@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1> E-Commerce App</h1>
+  </header>
+
+  <!-- Authentication -->
+  <div class="auth-container">
+    <div id="loginForm" class="auth-form">
+      <h2>Login</h2>
+      <input type="text" id="loginUser" placeholder="Username">
+      <input type="password" id="loginPass" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p>Don't have an account? <a href="#" onclick="showRegister()">Register</a></p>
+    </div>
+
+    <div id="registerForm" class="auth-form hidden">
+      <h2>Register</h2>
+      <input type="text" id="regUser" placeholder="Username">
+      <input type="password" id="regPass" placeholder="Password">
+      <button onclick="register()">Register</button>
+      <p>Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+    </div>
+  </div>
+
+  <!-- Store -->
+  <div id="store" class="hidden">
+    <h2>Products</h2>
+    <div class="filters">
+      <select id="categoryFilter" onchange="filterProducts()">
+        <option value="">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="clothing">Clothing</option>
+      </select>
+    </div>
+    <div id="products" class="products"></div>
+
+    <h2>Cart</h2>
+    <div id="cart"></div>
+    <button onclick="clearCart()">Clear Cart</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
